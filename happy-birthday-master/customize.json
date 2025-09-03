@@ -1,0 +1,23 @@
+{
+  "greeting": "Xin chào",
+  "name": "JOY Cẩm Nhung",
+  "greetingText": "Mình thật sự rất thích tên của bạn!",
+  "wishText": "Chúc cho mọi điều tuyệt vời luôn đồng hành cùng bạn! ;)",
+  "imagePath": "img/joynhung.png",
+  "text1": "Hôm nay là sinh nhật của bạn!!! :D",
+  "textInChatBox": "Chúc mừng sinh nhật bạn!! Yeee! Chúc bạn thật nhiều niềm vui, hạnh phúc...",
+  "sendButtonLabel": "Gửi",
+  "text2": "Đó là điều mình định làm.",
+  "text3": "Nhưng rồi mình dừng lại.",
+  "text4": "Mình nhận ra, mình muốn làm một điều gì đó",
+  "text4Adjective": "đặc biệt",
+  "text5Entry": "Bởi vì,",
+  "text5Content": "Bạn thật sự đặc biệt",
+  "smiley": ":)",
+  "bigTextPart1": "S",
+  "bigTextPart2": "N",
+  "wishHeading": "Chúc Mừng Sinh Nhật!",
+  "outroText": "Được rồi, bây giờ quay lại và cho mình biết bạn có thích không nhé.",
+  "replayText": "Hoặc nhấn vào đây nếu bạn muốn xem lại lần nữa.",
+  "outroSmiley": ":)"
+}
